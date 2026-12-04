@@ -169,4 +169,83 @@ Delhi Skill and Entrepreneurship University
 
 *Developed as part of the SR NEXT Data Analytics Project.*
 
+## Interactive Streamlit Dashboard
+
+The project includes an interactive dashboard built with Streamlit to explore Instagram influencer account data.
+
+### Dashboard Features
+- Key performance indicators (total influencers, average followers, countries and categories)
+- Filter influencers by country, category and follower segment
+- Search influencers by Instagram username
+- View individual influencer profiles
+- Visualize follower segments, categories and top countries
+- Download filtered influencer data as a CSV file
+- Basic dataset validation and error handling
+
+### Run the Dashboard
+
+1. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+2. Start the Streamlit application:
+
+```bash
+python -m streamlit run app.py
+```
+
+3. Open the local URL displayed in your terminal, usually:
+
+```text
+http://localhost:8501
+```
+## Phase 2 – Influencer Engagement Analytics & Brand Campaign Intelligence
+
+Phase 2 extends the project with post-level engagement analysis and a brand campaign recommendation system.
+
+### Phase 2 Features
+
+- Analyze Instagram post-level likes and comments.
+- Calculate post-level engagement rates.
+- Calculate average engagement rates for influencers.
+- Rank influencers based on engagement performance.
+- Generate automated influencer performance insights.
+- Compare influencer engagement against the dataset benchmark.
+- Recommend influencers based on brand campaign requirements.
+- Calculate experimental campaign suitability scores.
+- Generate individual influencer recommendation reasons.
+- Export campaign recommendations and ranking reports as CSV files.
+
+### Brand Campaign Recommendation
+
+The recommendation engine allows brands to specify:
+
+- Minimum engagement rate
+- Maximum follower count
+- Preferred influencer category
+
+The system filters eligible influencers and ranks the matches based on campaign criteria.
+
+### Dashboard Enhancements
+
+- Interactive campaign filters
+- Campaign performance summary
+- Eligible influencer comparison
+- Engagement rate bar chart
+- Best influencer recommendation
+- Downloadable campaign report
+
+### Run the Project
+
+From the project root directory:
+
+```bash
+python src/load_posts.py
+python -m streamlit run app.py
+```
+
+**Note:** Phase 2 currently uses a small synthetic dataset for demonstration and testing. Campaign scores and automated insights are experimental, not validated industry benchmarks.
+
 

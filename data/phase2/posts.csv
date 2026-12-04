@@ -1,0 +1,7 @@
+username,post_id,likes,comments,followers,category
+creator_a,101,2000,150,50000,Beauty
+creator_a,102,3000,200,50000,Beauty
+creator_b,103,5000,300,100000,Fashion
+creator_b,104,4000,250,100000,Fashion
+creator_c,105,1500,100,25000,Beauty
+creator_c,106,2500,180,25000,Beauty

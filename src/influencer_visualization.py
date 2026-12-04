@@ -21,7 +21,6 @@ top_countries = df["country"].fillna("Unknown").value_counts().head(10)
 # Create the chart
 plt.figure(figsize=(10, 6))
 top_countries.plot(kind="bar")
-
 plt.title("Top 10 Countries by Influencer Count")
 plt.xlabel("Country")
 plt.ylabel("Number of Influencers")

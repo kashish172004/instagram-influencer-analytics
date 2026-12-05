@@ -286,3 +286,16 @@ Phase 4 currently uses synthetic demonstration data. ROI calculations, UTM analy
 
 
 
+## 📸 Project Screenshots
+
+### 1. Master Dashboard
+![SR NEXT Dashboard](screenshots/dashboard_overview.png.jpeg)
+
+### 2. UTM Tracking Analytics
+![UTM Analytics](screenshots/utm_analytics.png.jpeg)
+
+### 3. Affiliate Revenue Analytics
+![Affiliate Analytics](screenshots/affiliate_analytics.png.jpeg)
+
+### 4. Automated Campaign Recommendations
+![Campaign Recommendations](screenshots/campaign_recommendations.png.jpeg)

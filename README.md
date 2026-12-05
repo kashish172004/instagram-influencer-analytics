@@ -249,3 +249,40 @@ python -m streamlit run app.py
 **Note:** Phase 2 currently uses a small synthetic dataset for demonstration and testing. Campaign scores and automated insights are experimental, not validated industry benchmarks.
 
 
+## Phase 4 – Campaign Tracking & ROI Analytics
+
+The SR NEXT project now includes a campaign tracking and analytics dashboard built with Python, Pandas, and Streamlit.
+
+### Features
+
+- **Campaign ROI Tracking:** Calculates campaign costs, revenue, ROI, and conversion rates.
+- **UTM Tracking Analytics:** Analyzes clicks, conversions, and conversion rates.
+- **Affiliate Revenue Tracking:** Calculates product sales revenue and influencer commissions.
+- **Master Analytics Dashboard:** Combines campaign, UTM, and affiliate analytics in one interface.
+- **Influencer Filtering:** Filters dashboard results by individual influencer.
+- **CSV Downloads:** Exports campaign, UTM, and affiliate reports.
+- **Automated Recommendations:** Provides rule-based campaign performance suggestions.
+- **Input Validation:** Checks required dataset columns and handles missing or empty CSV files.
+
+### Technologies Used
+
+- Python
+- Pandas
+- Streamlit
+- CSV
+- Git and GitHub
+
+### Run the Dashboard
+
+```bash
+python -m streamlit run src/sr_next_master_dashboard.py --server.port 8504
+```
+
+Open `http://localhost:8504` in your browser.
+
+### Data Disclaimer
+
+Phase 4 currently uses synthetic demonstration data. ROI calculations, UTM analytics, affiliate revenue, and recommendations are examples for testing and learning. They are not verified real-world campaign results. UTM click analytics require integration with an actual tracking system to collect live events.
+
+
+

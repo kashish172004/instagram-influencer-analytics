@@ -526,3 +526,33 @@ st.caption(
     "SR NEXT | Instagram Influencer Analytics | "
     "Built using Python, Pandas, Matplotlib and Streamlit"
 )
+# ==========================================
+# 12. ENGAGEMENT RATE PREDICTION
+# ==========================================
+
+import joblib
+
+st.divider()
+
+st.header("🤖 ML-Based Engagement Rate Prediction")
+
+# Load trained model
+model = joblib.load("data/phase2/engagement_model.pkl")
+
+st.write("Enter post details to estimate engagement rate.")
+
+likes = st.number_input("Expected Likes", min_value=0, value=2000)
+
+comments = st.number_input("Expected Comments", min_value=0, value=150)
+
+followers = st.number_input("Followers", min_value=1, value=50000)
+
+if st.button("Predict Engagement Rate"):
+
+    prediction = model.predict(
+        [[likes, comments, followers]]
+    )
+
+    st.success(
+        f"Predicted Engagement Rate: {prediction[0]:.2f}%"
+    )

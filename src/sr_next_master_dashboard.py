@@ -1,6 +1,7 @@
 
 import streamlit as st
 import pandas as pd
+import ollama
 
 st.set_page_config(
     page_title="SR NEXT Master Dashboard",
@@ -221,3 +222,43 @@ for _, row in campaign.iterrows():
 st.caption(
     "SR NEXT | Demonstration project using synthetic campaign data."
 )
+
+# Local AI Marketing Assistant
+st.divider()
+st.header("6. 🤖 SR NEXT AI Marketing Assistant")
+st.caption("Powered by Ollama and Llama 3.2 — runs locally")
+
+with st.form("ai_assistant_form"):
+    user_question = st.text_input(
+        "Ask an Instagram marketing question:",
+        placeholder="How can I improve influencer engagement?"
+    )
+
+    ask_button = st.form_submit_button("Generate AI Advice")
+
+if ask_button:
+    if user_question.strip():
+        with st.spinner("AI is generating your answer..."):
+            try:
+                response = ollama.chat(
+                    model="llama3.2",
+                    messages=[
+                        {
+                            "role": "system",
+                            "content": "You are an expert Instagram influencer marketing assistant. Give practical, clear advice."
+                        },
+                        {
+                            "role": "user",
+                            "content": user_question
+                        }
+                    ]
+                )
+
+                st.success("AI Response")
+                st.write(response["message"]["content"])
+
+            except Exception as e:
+                st.error(f"AI Assistant Error: {e}")
+                st.info("Check that Ollama is running and llama3.2 is installed.")
+    else:
+        st.warning("Please enter a question.")

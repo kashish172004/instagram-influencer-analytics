@@ -1,23 +1,23 @@
-import os
-from openai import OpenAI
-from dotenv import load_dotenv
 
-# Load API key from .env
-load_dotenv()
+import ollama
 
-api_key = os.getenv("OPENAI_API_KEY")
+print("\nSR NEXT AI Assistant")
+print("---------------------")
 
-if not api_key:
-    raise ValueError("OpenAI API key not found!")
+try:
+    response = ollama.chat(
+        model="llama3.2",
+        messages=[
+            {
+                "role": "user",
+                "content": "You are an Instagram marketing expert. Give me one practical tip to improve influencer engagement."
+            }
+        ]
+    )
 
-# Connect to OpenAI
-client = OpenAI(api_key=api_key)
+    print("\nAI Marketing Tip:")
+    print(response["message"]["content"])
 
-# Send a test message
-response = client.responses.create(
-    model="gpt-4.1-mini",
-    input="You are an Instagram marketing expert. Give me one tip to improve influencer engagement."
-)
-
-print("\nSR NEXT AI Assistant:")
-print(response.output_text)
+except Exception as e:
+    print("\nOllama Error:", e)
+    print("Please check that Ollama is running and llama3.2 is available.")
